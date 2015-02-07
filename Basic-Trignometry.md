@@ -32,6 +32,7 @@ An Angle is formed when two lines or rays intersect.
 * Sum of the lengths of any two sides of a triangle is always greater than the length of remaining side.
 * The largest side is opposite to largest angle, smallest side opposite to smallest angle and similarly for the
   remaining side.
+
 ***
 
 # Right angle Triangle
