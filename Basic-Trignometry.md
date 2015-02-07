@@ -28,7 +28,7 @@ An Angle is formed when two lines or rays intersect.
 
 ***
 ### Some fundamental properties of traingle
-* The three angles of a triangle is 180 degree.
+* The sum of three angles of a triangle is 180 degree.
 * Sum of the lengths of any two sides of a triangle is always greater than the length of remaining side.
 * The largest side is opposite to largest angle, smallest side opposite to smallest angle and similarly for the
   remaining side.
