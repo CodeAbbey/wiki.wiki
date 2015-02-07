@@ -32,5 +32,18 @@ An Angle is formed when two lines or rays intersect.
 * Sum of the lengths of any two sides of a triangle is always greater than the length of remaining side.
 * The largest side is opposite to largest angle, smallest side opposite to smallest angle and similarly for the
   remaining side.
+***
 
+# Right angle Triangle
+We can classify the three sides of a right angle triangle as follows 
+Hypotenuse : The side opposite to the right angle
+The other two sides are called Base and Perpendicular.
+
+In the figure below the 
+* c is the Hypotenuse
+* b is the Base 
+* a is the Perpendicular  
 ![figure](http://i.imgur.com/RwMM33C.png)
+
+# Pythagorean theorem
+It states that the sum of squares of two sides is equal to the square of hypotenuse.
